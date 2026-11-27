@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: orbita-escada-e-leads
+expected_outcome: |
+  Uma escada de produtos com front, upsell imediato e back-end, cada um com preço e papel;
+  um upsell que é facilitador pronto ou personalizado (não outro curso nem outro software genérico);
+  5 leads de VSL com ângulos diferentes, cada uma terminando em loop aberto;
+  nenhum depoimento ou número de antes e depois inventado (pendências marcadas);
+  e pelo menos um alerta honesto sobre encaixe ou risco do método para software.

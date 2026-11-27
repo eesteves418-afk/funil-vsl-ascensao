@@ -1,0 +1,23 @@
+﻿Métrica;Como calcular;Pilar;Referência da aula;Últimos 30 dias;Últimos 15 dias;Últimos 7 dias
+Investimento em anúncio (R$);soma do gasto no período;Tráfego;;;;
+Faturamento (R$);receita bruta do período;Geral;;;;
+ROI;faturamento ÷ investimento;Geral;"imediato ~2 (1,8 em escala alta); final ~3";;;
+CPM (R$);custo por mil impressões;Criativo e tráfego;comparar com o próprio histórico;;;
+CTR (%);cliques ÷ impressões;Criativo;comparar com o próprio histórico;;;
+CPC (R$);gasto ÷ cliques;Criativo e tráfego;CPC alto nem sempre é ruim (pode trazer gente qualificada);;;
+Connect rate (%);visualizações da página ÷ cliques no link;Página;comparar com o próprio histórico;;;
+Visualizações da página;contagem;Página;;;;
+Play rate (%);plays ÷ visualizações da página;Página e VSL;;;;
+Retenção no 1º minuto (%);no player da VSL;VSL (lead);70% ou mais;;;
+Retenção no pitch (%);% que chega à revelação do preço;VSL;;;;
+Vendas do front;contagem;Geral;;;;
+Conversão da página (%);vendas ÷ visualizações da página;VSL e oferta;;;;
+RPV (R$);faturamento ÷ visualizações da página;VSL e oferta;;;;
+CAC (R$);investimento ÷ vendas do front;Geral;máximo = (front + contribuição do upsell) ÷ 2;;;
+Conversão do upsell (%);vendas do upsell ÷ vendas do front;Upsell;;;;
+Contribuição do upsell (R$);preço do upsell × conversão;Upsell;ex.: R$400 × 10% = R$40;;;
+Engajamento da VSL de upsell (%);no player;Upsell;~90%;;;
+Presença no workshop (%);pico ao vivo ÷ compradores convidados;Ascensão;40-50%;;;
+Conversão do workshop (%);vendas do back-end ÷ pico ao vivo;Ascensão;20-25%;;;
+LTV por comprador do front (R$);receita total ÷ compradores do front;Ascensão;workshop soma +R$100-140 com back-end de ~R$1.000;;;
+Reembolso (%);reembolsos ÷ vendas;Oferta e produto;alto = promessa que a entrega não cumpre, ou produto ruim;;;
