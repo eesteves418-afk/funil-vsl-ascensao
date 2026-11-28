@@ -24,15 +24,6 @@ Os tickets da aula (front de R$197-297, upsell de R$497-697) são de infoproduto
 - **História:** a do fundador, por que criou a ferramenta.
 - **Cuidados:** a categoria "otimizador" carrega desconfiança (há muito "booster" milagroso). Honestidade e prova verificável são o diferencial. Se o produto altera configurações sensíveis (segurança, atualizações), a oferta tem de dizer isso com clareza.
 
-## Loja de itens para FiveM (roupas e peds sob encomenda)
-
-- O comprador que paga mais costuma ser o **dono do servidor**, não o jogador.
-- **Front:** um pack pronto (roupas ou peds) que resolve uma dor do dono (ex.: identidade visual do servidor). Ticket baixo tende a pedir mini-VSL ou vídeo curto.
-- **Upsell facilitador:** personalização do pack (cores, logos e uniformes das facções do servidor).
-- **Back-end:** guarda-roupa completo sob medida ou assinatura de itens novos por mês. **High-end:** projeto exclusivo, vendido pelo comercial (WhatsApp, Discord).
-- **Canal:** o público é de nicho; comunidades, Discord e criadores de FiveM podem render mais que tráfego frio no Meta. Teste pequeno antes.
-- **Cuidados:** confira os termos da Cfx.re e da Rockstar sobre venda de itens, e não use marcas reais (logos de grife) nas roupas.
-
 ## Serviço (ex.: produção de vídeo)
 
 Funciona melhor como serviço produtizado: front = diagnóstico ou peça pequena com preço fechado; upsell = "a gente faz por você"; back-end = pacote mensal; high-end = produção completa.
